@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartsonnect",
+        "uuid": 39610456,
+        "checksum": "az0ky"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
